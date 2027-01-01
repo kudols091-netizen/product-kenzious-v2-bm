@@ -1,0 +1,36 @@
+# Local runner secrets, proxy keys & browser profiles (NEVER commit)
+runner/.runner-secret.json
+runner/.proxy-pool.json
+runner/profiles-data/
+
+# Backend live config & local DB
+api/config.php
+api/data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment & key material
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Build, deploy staging, bundled Chromium & release binaries
+.deploy_stage/
+webapp/node_modules/
+webapp/dist/
+desktop-installer/cache/
+desktop-installer/stage/
+desktop-installer/dist/
+Ban-Giao-Nhan-Su-Kenzious-V2/
+Ban-Giao-Nhan-Su-Kenzious-V2.zip
+*.exe
+*.zip
+*.tar.gz
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

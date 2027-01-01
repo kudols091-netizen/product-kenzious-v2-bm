@@ -1,0 +1,8 @@
+{
+  "name": "kenzious-mail-inbox",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "vars": {
+    "WEBHOOK_URL": "https://v2.kenzious.com/api/v1/tools/mail-webhook"
+  }
+}

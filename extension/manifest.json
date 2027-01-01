@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "Kenzious V2 Bridge",
+  "version": "2.0.0",
+  "description": "Cầu nối riêng của Kenzious V2 (v2.kenzious.com) để quản lý Clone/Instagram, BM, ADS, Pixel, Fanpage, Group và tự động hóa Pipeline.",
+  "permissions": [
+    "cookies",
+    "tabs",
+    "storage",
+    "proxy",
+    "declarativeNetRequest",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://v2.kenzious.com/*",
+    "http://localhost:5178/*",
+    "http://127.0.0.1:5178/*",
+    "https://*.facebook.com/*",
+    "https://graph.facebook.com/*",
+    "https://business.facebook.com/*",
+    "https://adsmanager.facebook.com/*",
+    "https://*.instagram.com/*",
+    "https://i.instagram.com/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://v2.kenzious.com/*",
+        "http://localhost:5178/*",
+        "http://127.0.0.1:5178/*"
+      ],
+      "js": [
+        "content/bridge.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "Kenzious V2 Bridge",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

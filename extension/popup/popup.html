@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Kenzious V2 Bridge</title>
+  <style>
+    body {
+      margin: 0;
+      width: 310px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #151d2a;
+      color: #e2e8f0;
+      padding: 14px;
+    }
+    .card {
+      background: #19212d;
+      border: 1px solid #354355;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .title { font-size: 14px; font-weight: 700; color: #fff; }
+    .badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.2);
+      border: 1px solid rgba(59, 130, 246, 0.55);
+      color: #93c5fd;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      padding: 5px 0;
+      border-bottom: 1px solid #2c3849;
+    }
+    .row:last-child { border-bottom: none; }
+    .muted { color: #94a3b8; }
+    .ok { color: #4ade80; font-weight: 600; }
+    .warn { color: #fbbf24; font-weight: 600; }
+    .btn {
+      width: 100%;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid rgba(59, 130, 246, 0.65);
+      background: #2563eb;
+      color: #eff6ff;
+      font-weight: 600;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .btn:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <div class="brand">
+    <div class="title">Kenzious V2 Bridge</div>
+    <span class="badge">v2.0.0</span>
+  </div>
+  <div class="card">
+    <div class="row"><span class="muted">Facebook Session</span><span id="fb-status" class="warn">Đang kiểm tra...</span></div>
+    <div class="row"><span class="muted">UID hiện tại</span><span id="fb-uid">—</span></div>
+    <div class="row"><span class="muted">Token / fb_dtsg</span><span id="fb-token">—</span></div>
+    <div class="row"><span class="muted">Instagram Session</span><span id="ig-status" class="warn">—</span></div>
+  </div>
+  <button id="open-webapp" class="btn">Mở Kenzious V2 (v2.kenzious.com)</button>
+  <script src="popup.js"></script>
+</body>
+</html>
